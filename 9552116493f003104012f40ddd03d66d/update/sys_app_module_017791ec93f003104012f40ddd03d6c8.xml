@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="student_table">897791ec93f003104012f40ddd03d6bf</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>student_tables</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1757478_smart_0_student_table</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1757478_smart_0.student_table_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-08 15:38:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>017791ec93f003104012f40ddd03d6c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>student_tables</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="smart student connect" source="x_1757478_smart_0">9552116493f003104012f40ddd03d66d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="smart student connect">9552116493f003104012f40ddd03d66d</sys_scope>
+        <sys_update_name>sys_app_module_017791ec93f003104012f40ddd03d6c8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-08 15:38:26</sys_updated_on>
+        <timeline_page/>
+        <title>student_tables</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>
